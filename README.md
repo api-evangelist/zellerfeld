@@ -64,23 +64,84 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Zellerfeld is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Zellerfeld is a shoe company that offers printed shoes on every foot, leveraging 3D printing technology to create custom-fit footwear. Based in Austin and Hamburg, the company ships worldwide and provides a range of products including collaborations with major brands. Their platform includes a help center, privacy policy, terms of service, and various customer support resources, reflecting a comprehensive e‑commerce operation.
 
-**Areas:** Company
+**Areas:** Company · Shoes · 3DPrinting · ECommerce · CustomFit
 
 ## Zellerfeld on APIs.io
 
 Everything profiled for Zellerfeld is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zellerfeld/](https://apis.io/providers/zellerfeld/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Zellerfeld API](https://apis.io/apis/zellerfeld/zellerfeld-api/) — API for Zellerfeld e‑commerce platform, providing product, order and customer data.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Zellerfeld Domain Security](https://apis.io/security/zellerfeld/zellerfeld-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://forgeglobal.com/zellerfeld_stock/)
+- [Website](https://www.zellerfeld.com/)
+- [Documentation](https://help.zellerfeld.com/)
+- [Support](https://help.zellerfeld.com/hc/en-us)
+- [GitHub](https://github.com/zellerfeld)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/zellerfeld/](https://apis.io/providers/zellerfeld/).
+**Kin Score 7.8** — minimal · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 14.3 |
+| Access clarity | 0.0 |
+
+**Agent readiness 9.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zellerfeld/](https://apis.io/providers/zellerfeld/).
 
 ## How this profile is made
 
